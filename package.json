@@ -1,0 +1,23 @@
+{
+  "name": "practica-final-electiva-2",
+  "version": "1.0.0",
+  "description": "Practica final DevOps CI/CD con GitHub Actions, Docker y Render. Hola Mundo en Express.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "test": "jest --runInBand"
+  },
+  "author": "Franklyn Raphael Hidalgo Fermín (Frank0499)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}

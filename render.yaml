@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: practica-final-electiva-2
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: "npm ci"
+    startCommand: "npm start"
+    healthCheckPath: "/"
+    autoDeploy: false  # El despliegue lo dispara el Deploy Hook del workflow
